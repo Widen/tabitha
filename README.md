@@ -1,6 +1,5 @@
 # Tabitha
 
-[![Build Status](https://github.com/Widen/tabitha/actions/workflows/ci.yml/badge.svg)](https://github.com/Widen/tabitha/actions/workflows/ci.yml)
 ![Maven Central](https://img.shields.io/maven-central/v/com.widen/tabitha-core)
 
 Tabular data reading, writing, and processing library for JVM languages.
