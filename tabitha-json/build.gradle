@@ -1,6 +1,0 @@
-description = 'Tabitha plugins for line-separated JSON.'
-
-dependencies {
-    compile project(':tabitha-core')
-    compile 'com.google.code.gson:gson:2.8.5'
-}
