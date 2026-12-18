@@ -7,5 +7,5 @@ description = "Tabitha plugins for line-separated JSON."
 
 dependencies {
     api(project(":tabitha-core"))
-    api(libs.gson)
+    implementation(libs.gson)
 }
