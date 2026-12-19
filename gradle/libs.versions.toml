@@ -10,7 +10,7 @@ slf4j = "1.7.25"
 classindex = { module = "org.atteo.classindex:classindex", version.ref = "classindex" }
 commons-collections4 = { module = "org.apache.commons:commons-collections4", version = "4.2" }
 commons-io = { module = "commons-io:commons-io", version = "2.6" }
-commons-lang3 = { module = "org.apache.commons:commons-lang3", version = "3.4" }
+commons-lang3 = { module = "org.apache.commons:commons-lang3", version = "3.18.0" }
 gson = { module = "com.google.code.gson:gson", version = "2.8.5" }
 groovy-all = { module = "org.codehaus.groovy:groovy-all", version.ref = "groovy" }
 lombok = { module = "org.projectlombok:lombok", version.ref = "lombok" }
